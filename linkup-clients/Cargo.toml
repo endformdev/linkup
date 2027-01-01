@@ -13,10 +13,10 @@ thiserror = { workspace = true }
 url = { workspace = true }
 
 http-body = "1.1.0"
-hyper-rustls = { version = "0.27.10", default-features = false, features = [
+hyper-rustls = { version = "0.27.11", default-features = false, features = [
     "http1",
     "http2",
     "ring",
 ] }
-hyper-util = { version = "0.1.21", features = ["client-legacy"] }
+hyper-util = { version = "0.1.23", features = ["client-legacy"] }
 rustls-native-certs = "0.8.5"
